@@ -1,5 +1,5 @@
 (() => {
-  const WHATSAPP_NUMBER = "966500000000"; // TODO: ضع رقم واتساب الحقيقي بدون +
+  const WHATSAPP_NUMBER = "966530820175"; // TODO: ضع رقم واتساب الحقيقي بدون +
 
   const buildWhatsAppLink = (message) => {
     const base = `https://wa.me/${WHATSAPP_NUMBER}`;
